@@ -1,23 +1,107 @@
-# Dimple Ghormode
 
-**Aspiring DevOps & Cloud Engineer** | BCA Graduate (2026) | Nagpur, India
+<div align="center">
 
-I'm learning Linux, AWS, and Git/GitHub through a 6-month DevOps & Cloud training, and I'm looking for entry-level DevOps / Cloud roles.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=6366F1&height=160&section=header&text=Dimple%20Ghormode&fontSize=40&fontColor=ffffff" width="100%" />
+
+### ☁️ Aspiring DevOps & Cloud Engineer
+
+**Learning • Building • Growing**
+
+<img src="https://img.shields.io/badge/AWS-Cloud-orange?style=for-the-badge&logo=amazonaws&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-Administration-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+<img src="https://img.shields.io/badge/Git-Version%20Control-F05032?style=for-the-badge&logo=git&logoColor=white" />
+
+</div>
 
 ---
 
-## Skills
+## 👩‍💻 About Me
 
-![Linux](https://img.shields.io/badge/Linux-2C3E50?style=flat-square&logo=linux&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+Hello! I'm **Dimple Ghormode**, a BCA graduate currently pursuing MCA. I'm passionate about Cloud Computing and DevOps and enjoy learning new technologies through hands-on practice.
 
-## Education
+- 🎓 MCA Student at RTMNU
+- 🎓 BCA Graduate — CGPA **8.74**
+- ☁️ Learning AWS Cloud Services
+- 🐧 Practising Linux Administration
+- 🔧 Exploring Git & GitHub
+- 📚 Currently pursuing DevOps & Cloud training
+- 🎯 Aspiring Cloud / DevOps Engineer
 
-**Bachelor of Computer Applications (BCA)**, 2026
-G. H. Raisoni College of Engineering and Technology | CGPA: 8.74
+---
 
-## Contact
+## 🛠️ Technical Skills
 
-[LinkedIn](https://www.linkedin.com/in/dimple-ghormode-593232316/) | [GitHub](https://github.com/DimpleGhormode) | dimpleghormode@gmail.com
+- **Cloud Platform:** AWS
+- **Operating System:** Linux
+- **Version Control:** Git, GitHub
+- **AWS Services:** EC2, EBS, VPC, IAM
+- **DevOps Fundamentals:** Linux administration and cloud infrastructure
+
+---
+
+## 💻 Technology Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=aws,linux,git,github" />
+
+</div>
+
+---
+
+## 📚 Currently Learning
+
+- Linux user and group management
+- File permissions and process management
+- AWS EC2, EBS, VPC and IAM fundamentals
+- Git commands and GitHub repositories
+- Cloud infrastructure and DevOps concepts
+
+---
+
+## 📊 GitHub Activity
+
+- [View my GitHub repositories](https://github.com/DimpleGhormode?tab=repositories)
+- [View my GitHub contributions](https://github.com/DimpleGhormode)
+
+---
+
+## 🎓 Education
+
+**Master of Computer Applications (MCA)**
+
+- University: Rashtrasant Tukadoji Maharaj Nagpur University (RTMNU)
+- Status: Currently Pursuing
+
+**Bachelor of Computer Applications (BCA)**
+
+- College: G. H. Raisoni College of Engineering and Technology
+- Graduation: 2026
+- CGPA: 8.74
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/dimple-ghormode-593232316/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:dimpleghormode@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://github.com/DimpleGhormode">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**"Small steps every day lead to big achievements."**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=6366F1&height=100&section=footer" width="100%" />
+
+</div>
+
